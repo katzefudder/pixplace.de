@@ -124,7 +124,9 @@ export default {
         html:
           'Unbekannte Codes werden rot und blockieren das Speichern, ein Tippfehler landet also nie in einer ' +
           'veröffentlichten Bildunterschrift. Roster lassen sich von einer URL laden und von einem ganzen Team von ' +
-          'Fotografen teilen. Ein eingebauter Editor zeigt fehlerhafte Zeilen und doppelte Codes. Auf dem Mac streicht die ' +
+          'Fotografen teilen. Jedes Template wählt seine eigenen Roster: Handball und Eishockey kommen sich mit gleichen ' +
+          'Codes nicht in die Quere, und für ein Pokalspiel DEL gegen DEL 2 gelten beide Listen. Ein eingebauter Editor ' +
+          'zeigt fehlerhafte Zeilen und doppelte Codes. Auf dem Mac streicht die ' +
           'Rechtschreibprüfung Tippfehler an und lässt Namen aus dem Roster in Ruhe.',
       },
       {
@@ -230,7 +232,9 @@ export default {
         title: 'Correct names, every time',
         html:
           'Unknown codes turn red and block saving, so a typo never ends up in a published caption. Rosters can be loaded ' +
-          'from a URL and shared by a whole team of photographers. A built-in editor flags broken lines and conflicting ' +
+          'from a URL and shared by a whole team of photographers. Each template picks its own rosters: handball and ice ' +
+          'hockey never clash over the same codes, and a cup game DEL vs DEL 2 uses both lists. A built-in editor flags ' +
+          'broken lines and conflicting ' +
           'codes. On macOS the spell checker underlines typos and leaves roster names alone.',
       },
       {
