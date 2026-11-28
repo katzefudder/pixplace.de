@@ -104,15 +104,16 @@ category `Captioner` / `Design Deck`, action `Download`; license requests: actio
 |---|---|---|
 | `captioner` | `pixplace-website` | `website_link()`/`buy_link()` by UI language, trial watermark with the new address (old one still removed), manuals, handout, installer URL |
 | `designdeck` | `pixplace-website` | About/Help → Website to pixplace.de instead of the private GitHub repo, installer URLs, handout source (PDF: `make handout PHOTOS=…`) |
-| `katzefudder_de_2026` | `pixplace-redirects` | `/captioner`, `/designdeck` → redirect stubs to `/en/…`, top bar and About link to pixplace.de |
+| `katzefudder_de_2026` | `pixplace-move` (replaces `pixplace-redirects`, based on current `main`) | product pages removed (old URLs only via the edge rules below), top bar links to pixplace.de, short Pixplace project card with the tech stack on the home page |
 
 Merge the app branches into `main` only when the site is live: each push to `main` releases.
 
-On top of the katzefudder.de redirect stubs, add **Edge Rules** in the katzefudder.de pull zone
+katzefudder.de has no redirect pages of its own, so add these **Edge Rules** in the katzefudder.de pull zone
 (real 301s; trial watermarks and old links in photos point there forever):
 
 - `https://www.katzefudder.de/captioner*` → `https://www.pixplace.de/en/captioner`
 - `https://www.katzefudder.de/designdeck*` → `https://www.pixplace.de/en/designdeck`
+- `https://www.katzefudder.de/pixplace*` → `https://www.pixplace.de/en/platform`
 
 Careful not to match `/downloads/captioner/…`: the patterns above start at the path root, so
 they don't.

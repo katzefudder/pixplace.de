@@ -35,6 +35,22 @@
       </div>
     </section>
 
+    <section v-if="product.testimonial" class="section section--line">
+      <div class="container">
+        <figure class="quote">
+          <blockquote :lang="product.testimonial.lang">
+            <p v-for="(para, i) in product.testimonial.paragraphs" :key="i">{{ para }}</p>
+          </blockquote>
+          <figcaption v-if="product.testimonial.author">
+            <strong>
+              <a v-if="product.testimonial.url" :href="product.testimonial.url" target="_blank" rel="noopener">{{ product.testimonial.author }}</a>
+              <template v-else>{{ product.testimonial.author }}</template>
+            </strong><span v-if="product.testimonial.role"> · {{ product.testimonial.role }}</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="section section--line">
       <div class="container features">
         <div v-for="f in text.features" :key="f.title" class="feature">
@@ -121,6 +137,17 @@ const text = computed(() => product.value[lang.value])
 .feature { border-top: 2px solid var(--text); padding-top: 18px; }
 .feature p { margin: 0; }
 @media (max-width: 760px) { .features { grid-template-columns: minmax(0, 1fr); gap: 40px; } }
+
+.quote { margin: 0; max-width: 880px; padding-left: 28px; border-left: 2px solid var(--accent); }
+.quote blockquote { margin: 0; }
+.quote p { margin: 0 0 16px; font-size: 20px; line-height: 1.55; color: var(--text); }
+.quote p:first-child::before { content: '„'; }
+.quote p:last-child { margin-bottom: 0; }
+.quote p:last-child::after { content: '“'; }
+.quote figcaption { margin-top: 20px; font-size: 15px; color: var(--muted); }
+.quote figcaption strong { color: var(--text); font-weight: 600; }
+.quote figcaption a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+@media (max-width: 760px) { .quote { padding-left: 18px; } .quote p { font-size: 18px; } }
 
 .license { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; }
 .license > div:last-child { padding-top: 62px; }

@@ -78,6 +78,22 @@ export default {
     }],
   }],
   galleries: [{ id: 'captioner-screenshots', layout: 'grid', images: screenshots.slice(1) }],
+  // customer quote, German original on both language versions, wording must stay as sent
+  testimonial: {
+    lang: 'de',
+    paragraphs: [
+      'In der Sportfotografie zählt jede Sekunde! Genau hier spielt Captioner seine Stärken voll aus. Für mich ist das ' +
+        'Programm die erste Wahl, um Fotos nach dem Spiel blitzschnell zu sichten, auszuwählen und direkt für die ' +
+        'Weiterverwendung vorzubereiten.',
+      'Ein echtes Highlight ist die unkomplizierte Beschriftung per Rosterfile: Durch die Verwendung offener ' +
+        'Textdateien mit den aktuellen Teamaufstellungen sind Spielernamen und Bildunterschriften im Handumdrehen ' +
+        'eingefügt. So ist jedes Foto innerhalb weniger Sekunden IPTC-konform beschriftet und sofort einsatzbereit. ' +
+        'Klare Empfehlung für alle, die nicht nur im hektischen Redaktions- und Sportalltag keine Zeit zu verlieren haben!',
+    ],
+    author: 'A.Chuc, Chuc Fotografie',
+    role: 'Sportfotograf',
+    url: 'https://chuc.de',
+  },
 
   de: {
     title: 'Pixplace Captioner – Bilder beschriften für Sportfotografen | macOS & Windows',
