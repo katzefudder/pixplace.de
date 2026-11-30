@@ -12,11 +12,11 @@
     "@fontsource-variable/archivo": "^5.3.0",
     "@fontsource/ibm-plex-mono": "^5.3.0",
     "photoswipe": "^5.4.4",
-    "vue": "^3.5.0",
+    "vue": "^3.5.46",
     "vue-router": "^4.6.4"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.0",
+    "@vitejs/plugin-vue": "^6.0.11",
     "vite": "^7.3.1"
   }
 }
